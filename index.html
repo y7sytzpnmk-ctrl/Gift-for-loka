@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>هدية ليكي</title><style id="css">
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Segoe UI',Tahoma,sans-serif;min-height:100vh;min-height:100dvh;background:linear-gradient(160deg,#ffe3ef,#ead9f7);color:#a3124f;direction:rtl;overflow-x:hidden;text-align:center}
+body.dark{background:#6e3656}
+main{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{width:100%;max-width:360px;background:#fff8fb;border-radius:22px;padding:28px 20px;box-shadow:0 14px 40px #a3124f26;animation:in .7s}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+h1{font-size:22px;margin:12px 0 6px}p{font-size:14px;line-height:1.8}
+.ic{width:62px;height:62px;border-radius:50%;background:#fcd3e4;margin:auto;display:grid;place-items:center;font-size:28px;user-select:none;-webkit-user-select:none}
+input,textarea{width:100%;border:2px solid #f6b9d2;border-radius:14px;padding:12px;font:inherit;font-size:16px;background:#fff;color:#7a0f3d;text-align:center;margin-top:10px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:13px;margin-top:14px;font:inherit;font-weight:bold;color:#fff;background:linear-gradient(90deg,#f0548f,#c40f66);cursor:pointer}
+.ghost{background:#fbe0ec;color:#a3124f}
+.msg{min-height:26px;margin-top:10px;font-weight:bold}
+.fp{width:130px;height:130px;border-radius:50%;margin:20px auto;display:grid;place-items:center;background:conic-gradient(#c40f66 var(--p,0%),#fcd3e4 0);touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.fp span{width:114px;height:114px;border-radius:50%;background:#ffe9f2;display:grid;place-items:center}
+.fp svg{width:64px;fill:none;stroke:#c40f66;stroke-width:3;stroke-linecap:round;pointer-events:none}
+.env{position:relative;width:270px;height:180px;margin:130px auto 30px;cursor:pointer}
+.env div{position:absolute}.back{inset:0;background:#d98aab;border-radius:10px}
+.paper{left:18px;right:18px;top:14px;height:150px;background:#fffaf2;border-radius:8px;transition:transform 1s .5s;z-index:1;padding-top:24px;font-size:24px}
+.front{inset:0;background:#efb3cb;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2;border-radius:0 0 10px 10px}
+.flap{left:0;right:0;top:0;height:105px;background:#e79fbd;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .5s,z-index 0s .25s;z-index:4}
+.seal{left:113px;top:80px;width:44px;height:44px;border-radius:50%;background:#b0124f;color:#fff;display:grid;place-items:center;z-index:5}
+.open .flap{transform:rotateX(180deg);z-index:0}.open .paper{transform:translateY(-95px)}.open .seal{display:none}
+.light{color:#fff}
+.letter{text-align:right;background:repeating-linear-gradient(#fffaf2 0 31px,#f1cfd9 31px 32px);white-space:pre-wrap;line-height:32px;font-size:17px;padding:32px 20px;border-radius:14px;max-height:65vh;overflow:auto;color:#4a2030}
+.pol{background:#fff;padding:10px 10px 6px;box-shadow:0 8px 22px #0003;margin:16px auto 6px;width:240px;transform:rotate(-2deg);animation:in .5s}
+.pol .ph{width:100%;height:270px;object-fit:cover;display:grid;place-items:center;background:#fcd3e4;font-size:60px}
+.nav{display:flex;justify-content:center;align-items:center;gap:20px}.nav button{width:40px;height:40px;border:0;border-radius:50%;background:#fbe0ec;color:#a3124f;font-size:20px}
+.cake{position:relative;width:240px;height:230px;margin:20px auto;cursor:pointer}
+.cake div{position:absolute;left:50%;transform:translateX(-50%)}
+.t{bottom:80px;width:150px;height:65px;border-radius:14px;background:linear-gradient(#fff 0 18px,#f49ac0 18px)}
+.b{bottom:15px;width:210px;height:68px;border-radius:14px;background:linear-gradient(#fff 0 18px,#e86ea2 18px)}
+.pl{bottom:4px;width:240px;height:12px;border-radius:9px;background:#d9cbd3}
+.candle{bottom:143px;width:8px;height:42px;background:repeating-linear-gradient(45deg,#fff 0 5px,#c40f66 5px 9px);border-radius:3px}
+.candle i{position:absolute;left:-3px;top:-20px;width:14px;height:20px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 70%,#fff3a0,#ff9a1f);animation:fl .25s infinite alternate}
+@keyframes fl{to{transform:scale(1.15,.9)}}
+.out i{display:none}
+.heart{position:fixed;bottom:-30px;pointer-events:none;color:#ef6aa0;animation:up linear forwards;z-index:9}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.edit label{display:block;text-align:right;font-weight:bold;font-size:13px;margin-top:16px}
+.edit input,.edit textarea{text-align:right}
+.thumbs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.thumbs div{position:relative}.thumbs img{width:66px;height:66px;object-fit:cover;border-radius:8px}
+.thumbs button{position:absolute;top:0;right:0;border:0;border-radius:50%;width:22px;height:22px;background:#a3124f;color:#fff}
+.pen{position:fixed;top:12px;left:12px;border:0;border-radius:20px;padding:8px 14px;background:#fff;color:#a3124f;font:inherit;box-shadow:0 2px 10px #0002;z-index:10}
+</style></head><body><main id="root"></main><script id="data" type="application/json">{"nick": "لوكا", "from": "احمزز", "password": "29112026", "hint": "تاريخ أول مرة اتكلمنا فيها 😉", "wrong": "إنتي نسيتي أول مرة اتكلمنا كانت إمتى ولا إيه 🥲", "right": "أشطر كتكوتة في الدنيا ♥", "fingerText": "يلا يلا عشان تشوفي المفاجأة اللي عملهالك", "envTitle": "ليكي إنتي بس", "letter": "كل سنة وإنتي طيبة يا أحلى حاجة حصلتلي، بغض النظر عن الخناق اللي ماسك فينا ده، بس دي حاجه بسطانا احنا الاتنين اننا متمسكين ببعض اكتر و بنقدر نفهم بعض كمان و كمان.\n\nمن ساعة ما عرفتك وأيامي بقت أحلى، وضحكتك بقت أكتر حاجة بستناها، و علي طول صوت ضحكتك معايه بتزغرت في ودني اوي اوي و حاببها اوي.\n\nوجودك جنبي بيطمني، ومهما حاولت أوصف إنتي غالية عندي قد إيه مش هعرف.\n\nيارب السنة الجاية نحتفل سوا برضه.", "songTitle": "الأغنية اللي بتفكرني بيكي", "caption": "بحبك", "wish": "كل سنة وإنتي طيبة يا حبيبتي", "photos": [], "song": "", "final": true}</script><script id="app">
+var D=JSON.parse(document.getElementById('data').textContent);
+var root=document.getElementById('root'),audio=new Audio(),timer;
+audio.loop=true;
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
+function show(html,cls){clearInterval(timer);document.body.classList.toggle('dark',cls==='dark');root.innerHTML=html;scrollTo(0,0)}
+function $(s){return root.querySelector(s)}
+function digits(s){return s.replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632}).replace(/[\s\/\-.]/g,'')}
+function hearts(n){for(var i=0;i<n;i++){var h=document.createElement('span');h.className='heart';h.textContent=Math.random()<.5?'♡':'♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=12+Math.random()*18+'px';h.style.animationDuration=4+Math.random()*4+'s';document.body.appendChild(h);setTimeout(function(x){x.remove()},8000,h)}}
+setInterval(function(){hearts(1)},900);
+
+function lock(){
+ show('<div class="card"><div class="ic" id="ic">🔒</div><h1>استني يا '+esc(D.nick)+'</h1><p>'+esc(D.hint)+'</p><input id="pw" inputmode="numeric" autocomplete="off" placeholder="اكتبي الباسوورد هنا"><button class="btn" id="go">افتحي الهدية ♡</button><div class="msg" id="m"></div></div>');
+ $('#go').onclick=function(){if(digits($('#pw').value)===digits(D.password)){$('#m').textContent=D.right;hearts(30);setTimeout(finger,1200)}else $('#m').textContent=D.wrong};
+ var h;$('#ic').onpointerdown=function(){h=setTimeout(editor,2500)};$('#ic').onpointerup=$('#ic').onpointerleave=function(){clearTimeout(h)};
+}
+function finger(){
+ var arcs='';[6,12,18,24].forEach(function(r){arcs+='<path d="M'+(32-r)+' '+(38+r/3)+'V32a'+r+' '+r+' 0 0 1 '+2*r+' 0v'+(r/3+2)+'"/>'});
+ show('<div class="card"><p>حطي صباعك عشان نتأكد ♡</p><div class="fp" id="fp"><span><svg viewBox="0 0 64 64">'+arcs+'<path d="M32 32v18"/></svg></span></div><h1>'+esc(D.fingerText)+'</h1><p id="m">دوسي واستني…</p></div>');
+ var f=$('#fp'),p=0,done=false;
+ function stop(){if(done)return;clearInterval(timer);p=0;f.style.setProperty('--p','0%')}
+ f.oncontextmenu=function(e){e.preventDefault()};
+ f.onpointerdown=function(e){e.preventDefault();if(done)return;stop();timer=setInterval(function(){p+=2;f.style.setProperty('--p',p+'%');if(p>=100){done=true;clearInterval(timer);$('#m').textContent='اتأكدنا يا قمر 😍';hearts(25);setTimeout(envelope,1000)}},50)};
+ f.onpointerup=f.onpointerleave=f.onpointercancel=stop;
+}
+function envelope(){
+ show('<div><h1 class="light">'+esc(D.envTitle)+' ♡</h1><div class="env" id="e"><div class="back"></div><div class="paper">♡<br>'+esc(D.nick)+'</div><div class="front"></div><div class="flap"></div><div class="seal">♥</div></div><p class="light">دوسي على الظرف</p></div>','dark');
+ var o=false;$('#e').onclick=function(){if(o)return;o=true;this.classList.add('open');setTimeout(letter,2200)};
+}
+function letter(){
+ show('<div style="width:100%;max-width:380px"><div class="letter"><b>'+esc(D.nick)+'</b>\n\n'+esc(D.letter)+'\n\n<b>'+esc(D.from)+' ♥</b></div><button class="btn" id="n">لسه في مفاجأة كمان</button></div>');
+ $('#n').onclick=memories;
+}
+function memories(){
+ var i=0,ph=D.photos;
+ show('<div class="card"><p><b>'+esc(D.songTitle)+' ♡</b></p>'+(D.song?'<button class="btn ghost" id="play"></button>':'')+'<div class="pol"><div id="ph"></div><p id="cap"></p></div><div class="nav"><button id="pr">›</button><span id="c"></span><button id="nx">‹</button></div><button class="btn" id="n">آخر حاجة يا '+esc(D.nick)+' ♡</button></div>');
+ function draw(){$('#ph').innerHTML=ph.length?'<img class="ph" src="'+esc(ph[i])+'">':'<div class="ph">💞</div>';$('#cap').textContent=D.caption+' ♡';$('#c').textContent=(i+1)+'/'+Math.max(ph.length,1)}
+ function move(k){if(ph.length){i=(i+k+ph.length)%ph.length;draw()}}
+ draw();$('#pr').onclick=function(){move(-1)};$('#nx').onclick=function(){move(1)};
+ timer=setInterval(function(){move(1)},3000);
+ if(D.song){var b=$('#play'),lab=function(){b.textContent=audio.paused?'▶ شغلي الأغنية':'⏸ وقفي الأغنية'};if(audio.getAttribute('src')!==D.song)audio.src=D.song;audio.onplay=audio.onpause=lab;lab();audio.play().catch(lab);b.onclick=function(){audio.paused?audio.play():audio.pause()}}
+ $('#n').onclick=cake;
+}
+function cake(){
+ var c='';for(var i=0;i<5;i++)c+='<div class="candle" style="left:'+(32+i*9)+'%"><i></i></div>';
+ show('<div class="card"><h1>طفي الشمع 🎂</h1><p>اتمني أمنية ودوسي على التورتة</p><div class="cake" id="k"><div class="pl"></div><div class="b"></div><div class="t"></div>'+c+'</div><div id="w" hidden><h1>'+esc(D.wish)+' ♡</h1><button class="btn ghost" id="again">من الأول ↻</button></div></div>');
+ $('#k').onclick=function(){if(this.classList.contains('out'))return;this.classList.add('out');$('#w').hidden=false;hearts(60)};
+ $('#again').onclick=function(){audio.pause();audio.currentTime=0;lock()};
+}
+
+var fields=[['nick','اسم الدلع بتاعها'],['from','اسمك (توقيع الجواب)'],['password','الباسوورد (أرقام)'],['hint','تلميح الباسوورد'],['wrong','رسالة الباسوورد الغلط'],['right','رسالة الباسوورد الصح'],['fingerText','كلام شاشة البصمة'],['envTitle','الكلام فوق الظرف'],['letter','الجواب',1],['songTitle','الكلام فوق الأغنية'],['caption','الكلام تحت الصور'],['wish','معايدة التورتة']];
+function readURL(f){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){ok(r.result)};r.onerror=no;r.readAsDataURL(f)})}
+function shrink(f){return readURL(f).then(function(u){return new Promise(function(ok,no){var im=new Image();im.onload=function(){var s=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.8))};im.onerror=no;im.src=u})})}
+function editor(){
+ audio.pause();
+ var h='<div class="card edit"><h1>✏️ تعديل الهدية</h1>';
+ fields.forEach(function(f){h+='<label>'+f[1]+'</label>'+(f[2]?'<textarea rows="10" data-k="'+f[0]+'">'+esc(D[f[0]])+'</textarea>':'<input data-k="'+f[0]+'" value="'+esc(D[f[0]])+'">')});
+ h+='<label>الصور (تقدري تختاري كذا صورة)</label><input type="file" id="pics" accept="image/*" multiple><div class="thumbs" id="th"></div><label>الأغنية (ملف mp3 أو m4a)</label><input type="file" id="song" accept="audio/*"><p id="sn"></p><button class="btn ghost" id="try">👀 جربي الهدية</button><button class="btn" id="save">💾 احفظ نسخة الهدية</button><div class="msg" id="m"></div></div>';
+ show(h);
+ root.querySelectorAll('[data-k]').forEach(function(el){el.oninput=function(){D[el.dataset.k]=el.value}});
+ function thumbs(){$('#th').innerHTML=D.photos.map(function(p,i){return '<div><img src="'+esc(p)+'"><button data-i="'+i+'">×</button></div>'}).join('');$('#th').querySelectorAll('button').forEach(function(b){b.onclick=function(){D.photos.splice(+b.dataset.i,1);thumbs()}});$('#sn').textContent=D.song?'✅ في أغنية متضافة':''}
+ thumbs();
+ $('#pics').onchange=function(){var m=$('#m');m.textContent='بحمل الصور…';Promise.all([].map.call(this.files,shrink)).then(function(a){D.photos=D.photos.concat(a);thumbs();m.textContent=''}).catch(function(){m.textContent='في صورة مش راضية تتفتح، جرب JPG'})};
+ $('#song').onchange=function(){var f=this.files[0];if(!f)return;if(f.size>8e6){$('#m').textContent='الأغنية كبيرة، اختار ملف أقل من 8 ميجا';return}readURL(f).then(function(u){D.song=u;thumbs()})};
+ $('#try').onclick=lock;
+ $('#save').onclick=save;
+}
+function save(){
+ var out=Object.assign({},D,{final:true});
+ var end='</scr'+'ipt>';
+ var html='<!DOCTYPE html>\n<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>هدية ليكي</title><style id="css">'+document.getElementById('css').textContent+'</style></head><body><main id="root"></main><script id="data" type="application/json">'+JSON.stringify(out).replace(/</g,'\\u003c')+end+'<script id="app">'+document.getElementById('app').textContent+end+'</body></html>';
+ var m=$('#m');
+ function plain(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='index.html';document.body.appendChild(a);a.click();a.remove();m.textContent='نزلت باسم index.html ✅'}
+ if(window.claude&&window.claude.use){window.claude.use('downloads').then(function(d){if(!d)return plain();return d.save({filename:'index.html',data:html}).then(function(){m.textContent='اتحفظت ✅'})}).catch(function(){m.textContent='الحفظ متمش، جرب تاني'})}else plain();
+}
+if(!D.final){var p=document.createElement('button');p.className='pen';p.textContent='✏️ تعديل';p.onclick=editor;document.body.appendChild(p)}
+location.hash==='#edit'?editor():lock();
+</script></body></html>
